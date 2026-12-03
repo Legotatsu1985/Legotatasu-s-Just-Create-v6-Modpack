@@ -18,10 +18,10 @@
         "version": "3.0.9+mc1.21"
     },
     {
-        "filename": "architectury-13.0.11-neoforge.jar",
+        "filename": "architectury-13.0.12-neoforge.jar",
         "name": "Architectury",
         "url": "https://www.curseforge.com/projects/419699",
-        "version": "13.0.11"
+        "version": "13.0.12"
     },
     {
         "filename": "athena-neoforge-1.21.1-4.0.6.jar",
@@ -72,10 +72,10 @@
         "version": "0.1.1"
     },
     {
-        "filename": "cc-tweaked-1.21.1-forge-1.121.0.jar",
+        "filename": "cc-tweaked-1.21.1-forge-1.122.0.jar",
         "name": "CC: Tweaked",
         "url": "https://modrinth.com/mod/gu7yAYhd",
-        "version": "1.121.0"
+        "version": "1.122.0"
     },
     {
         "filename": "cccbridge-mc1.21.1-v1.7.3-neoforge.jar",
@@ -114,7 +114,7 @@
         "version": "9.0.5+1.21.1"
     },
     {
-        "filename": "Companion-1.21.1-NeoForge-6.3.0.jar",
+        "filename": "Companion-1.21.1-NeoForge-6.3.1.jar",
         "name": "Companion",
         "url": "https://modrinth.com/mod/4w0EzGRW",
         "version": "NONE"
@@ -126,10 +126,10 @@
         "version": "0.4.0-alpha.0.124+1.21.1"
     },
     {
-        "filename": "Controlling-neoforge-1.21.1-19.0.5.jar",
+        "filename": "Controlling-neoforge-1.21.1-19.0.7.jar",
         "name": "Controlling",
         "url": "https://modrinth.com/mod/xv94TkTM",
-        "version": "19.0.5"
+        "version": "19.0.7"
     },
     {
         "filename": "cosmeticarmorreworked-1.21.1-v1-neoforge.jar",
@@ -150,10 +150,10 @@
         "version": "6.0.10"
     },
     {
-        "filename": "create-aeronautics-bundled-1.21.1-1.3.2.jar",
+        "filename": "create-aeronautics-bundled-1.21.1-1.3.3.jar",
         "name": "Create Aeronautics",
         "url": "https://modrinth.com/mod/oWaK0Q19",
-        "version": "1.3.2"
+        "version": "1.3.3"
     },
     {
         "filename": "createdeliveryrequired-1.0.2.jar",
@@ -204,10 +204,10 @@
         "version": "2.1.3"
     },
     {
-        "filename": "createdieselgenerators-1.21.1-1.3.15.jar",
+        "filename": "createdieselgenerators-1.21.1-1.3.16.jar",
         "name": "Create Diesel Generators",
         "url": "https://modrinth.com/mod/ZM3tt6p1",
-        "version": "1.21.1-1.3.15"
+        "version": "1.21.1-1.3.16"
     },
     {
         "filename": "electroenergetics-1.21.1-1.1.4.jar",
@@ -222,10 +222,10 @@
         "version": "2.1.1-1.21.1"
     },
     {
-        "filename": "gadgets-and-gizmos-bundled-2.0.3.jar",
+        "filename": "gadgets-and-gizmos-bundled-2.1.3.jar",
         "name": "Create Gadgets & Gizmos Bundled",
         "url": "https://modrinth.com/mod/Sza3GgEL",
-        "version": "2.0.3"
+        "version": "2.1.3"
     },
     {
         "filename": "create_jetpack-forge-5.2.1.jar",
@@ -252,10 +252,10 @@
         "version": "1.6.8"
     },
     {
-        "filename": "createpropulsion-1.1.5.jar",
+        "filename": "createpropulsion-2.1.jar",
         "name": "Create Propulsion: Simulated",
         "url": "https://modrinth.com/mod/ApkoHNO9",
-        "version": "1.1.5"
+        "version": "2.1"
     },
     {
         "filename": "sliceanddice-4.3.4-neoforge.jar",
@@ -264,7 +264,7 @@
         "version": "4.3.4"
     },
     {
-        "filename": "create-stuff-additions1.21.1_v2.1.4b.jar",
+        "filename": "create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar",
         "name": "Create Stuff & Additions",
         "url": "https://modrinth.com/mod/aq9qUUQG",
         "version": "2.0.9"
@@ -276,10 +276,10 @@
         "version": "2.1"
     },
     {
-        "filename": "createultimine-1.21.1-neoforge-1.3.3.jar",
+        "filename": "createultimine-1.21.1-neoforge-1.4.0.jar",
         "name": "Create Ultimine",
         "url": "https://modrinth.com/mod/vUE54e5E",
-        "version": "1.3.3"
+        "version": "1.4.0"
     },
     {
         "filename": "aeroworks-1.5.0.jar",
@@ -312,16 +312,16 @@
         "version": "2.6.2b"
     },
     {
-        "filename": "simulatedcoasters-0.1.5.jar",
+        "filename": "simulatedcoasters-0.1.6.jar",
         "name": "Create: Coasters Simulated",
         "url": "https://modrinth.com/mod/W1ZUfWdr",
-        "version": "0.1.5"
+        "version": "0.1.6"
     },
     {
-        "filename": "create_connected-1.3.3-mc1.21.1.jar",
+        "filename": "create_connected-1.3.4-mc1.21.1.jar",
         "name": "Create: Connected",
         "url": "https://modrinth.com/mod/Vg5TIO6d",
-        "version": "1.3.3-mc1.21.1"
+        "version": "1.3.4-mc1.21.1"
     },
     {
         "filename": "copycats-3.0.11+mc.1.21.1-neoforge.jar",
@@ -348,10 +348,10 @@
         "version": "2.3a-BETA"
     },
     {
-        "filename": "emi_create_schematics-1.1.0.jar",
+        "filename": "emi_create_schematics-1.1.1.jar",
         "name": "Create: EMI Schematics",
         "url": "https://modrinth.com/mod/5bgqgixq",
-        "version": "1.1.0"
+        "version": "1.1.1"
     },
     {
         "filename": "create-enchantment-industry-2.5.4b.jar",
@@ -366,10 +366,10 @@
         "version": "1.3.2"
     },
     {
-        "filename": "extra_gauges-2.1.3.jar",
+        "filename": "extra_gauges-2.2.0.jar",
         "name": "Create: Extra Gauges",
         "url": "https://modrinth.com/mod/6YJgomwt",
-        "version": "2.1.3"
+        "version": "2.2.0"
     },
     {
         "filename": "createframed-1.21.1-1.8.2.jar",
@@ -510,10 +510,10 @@
         "version": "3.0.1.b"
     },
     {
-        "filename": "createschematicchecker-2.27.47-6.0-neoforge-1.21.1.jar",
+        "filename": "createschematicchecker-3.30.63-6.0-neoforge-1.21.1.jar",
         "name": "Create:Schematic Checker",
         "url": "https://modrinth.com/mod/ULzrAD1U",
-        "version": "2.27.47-6.0"
+        "version": "3.30.63-6.0"
     },
     {
         "filename": "createbetterfps-1.21.1-1.1.5.jar",
@@ -528,10 +528,10 @@
         "version": "1.0.2"
     },
     {
-        "filename": "curios-neoforge-9.5.1+1.21.1.jar",
+        "filename": "curios-neoforge-9.6.1+1.21.1.jar",
         "name": "Curios API",
         "url": "https://modrinth.com/mod/vvuO3ImH",
-        "version": "9.5.1+1.21.1"
+        "version": "9.6.1+1.21.1"
     },
     {
         "filename": "DecorativeBlocks-Reborn-neoforge-1.21.1-6.0.2.jar",
@@ -546,10 +546,10 @@
         "version": "1.4.1"
     },
     {
-        "filename": "deployer-0.1.3.jar",
+        "filename": "deployer-1.1.0.jar",
         "name": "Deployer",
         "url": "https://modrinth.com/mod/OZhUIuou",
-        "version": "0.1.3"
+        "version": "1.1.0"
     },
     {
         "filename": "Design-n-Decor-1.21.1-2.2b.jar",
@@ -612,16 +612,16 @@
         "version": "21.1.4"
     },
     {
-        "filename": "entityculling-neoforge-1.11.3-mc1.21.1.jar",
+        "filename": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
         "name": "EntityCulling",
         "url": "https://modrinth.com/mod/NNAgCjsB",
-        "version": "1.11.3"
+        "version": "1.12.2"
     },
     {
-        "filename": "ftb-library-neoforge-2101.1.39.jar",
+        "filename": "ftb-library-neoforge-2101.1.40.jar",
         "name": "FTB Library",
         "url": "https://www.curseforge.com/projects/404465",
-        "version": "2101.1.39"
+        "version": "2101.1.40"
     },
     {
         "filename": "ftb-ultimine-neoforge-2101.1.15.jar",
@@ -708,7 +708,7 @@
         "version": "1.3.0"
     },
     {
-        "filename": "journeymap-neoforge-1.21.1-6.0.9.jar",
+        "filename": "journeymap-neoforge-1.21.1-6.0.10.jar",
         "name": "Journeymap-NeoForge",
         "url": "https://modrinth.com/mod/lfHFW1mp",
         "version": "not a fabric mod"
@@ -726,10 +726,10 @@
         "version": "3.3.1"
     },
     {
-        "filename": "jeed-1.21-2.3.5-neoforge.jar",
+        "filename": "jeed-1.21-2.3.6-neoforge.jar",
         "name": "Just Enough Effects Descriptions",
         "url": "https://modrinth.com/mod/EO27GKs1",
-        "version": "1.21-2.3.5"
+        "version": "1.21-2.3.6"
     },
     {
         "filename": "justenoughfilters-3.1.5+neoforge-1.21.1.jar.disabled",
@@ -738,10 +738,10 @@
         "version": "3.1.5"
     },
     {
-        "filename": "jei-1.21.1-neoforge-19.70.0.469.jar",
+        "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
         "name": "Just Enough Items",
         "url": "https://modrinth.com/mod/u6dRKJwZ",
-        "version": "19.70.0.469"
+        "version": "19.76.1.484"
     },
     {
         "filename": "JustEnoughProfessions-neoforge-1.21.1-4.0.5.jar",
@@ -756,22 +756,22 @@
         "version": "1.6.0.66"
     },
     {
-        "filename": "Kiwi-1.21.1-NeoForge-15.8.7.jar",
+        "filename": "Kiwi-1.21.1-NeoForge-15.8.9.jar",
         "name": "Kiwi Library",
         "url": "https://modrinth.com/mod/ufdDoWPd",
-        "version": "15.8.7+neoforge"
+        "version": "15.8.9+neoforge"
     },
     {
-        "filename": "kotlinforforge-5.12.0-all.jar",
+        "filename": "kotlinforforge-5.13.0-all.jar",
         "name": "Kotlin for Forge",
         "url": "https://modrinth.com/mod/ordsPcFz",
-        "version": "uhJhCT7X"
+        "version": "9ZlVvei8"
     },
     {
-        "filename": "KotlinLangForge-2.18.0-k2.4.21-3.0+neoforge.jar",
+        "filename": "KotlinLangForge-2.20.1-k2.5.0-3.0+neoforge.jar",
         "name": "KotlinLangForge",
         "url": "https://modrinth.com/mod/1vrSzlao",
-        "version": "2.18.0-k2.4.21-3.0+neoforge"
+        "version": "2.20.1-k2.5.0-3.0+neoforge"
     },
     {
         "filename": "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
@@ -804,10 +804,10 @@
         "version": "1.8.2"
     },
     {
-        "filename": "ldlib2-neoforge-1.21.1-2.2.46.a-all.jar",
+        "filename": "ldlib2-neoforge-1.21.1-2.2.48-all.jar",
         "name": "LowDragLib2",
         "url": "https://modrinth.com/mod/B1CBVXHX",
-        "version": "2.2.46.a"
+        "version": "2.2.48"
     },
     {
         "filename": "mafglib-0.4.3+mc1.21.1.jar",
@@ -822,10 +822,16 @@
         "version": "1.1.6"
     },
     {
-        "filename": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
+        "filename": "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+        "name": "MezzConfig",
+        "url": "https://modrinth.com/mod/7tEfOcA7",
+        "version": "V6oWFnxW"
+    },
+    {
+        "filename": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
         "name": "ModernFix",
         "url": "https://modrinth.com/mod/nmDcB62a",
-        "version": "5.27.27+mc1.21.1"
+        "version": "5.28.0+mc1.21.1"
     },
     {
         "filename": "morejs-neoforge-1.21.1-0.16.0.jar",
@@ -876,16 +882,16 @@
         "version": "21.1.66"
     },
     {
-        "filename": "create_ratatouille-1.21.1-1.4.0.jar",
+        "filename": "create_ratatouille-1.21.1-1.4.1.jar",
         "name": "Ratatouille",
         "url": "https://modrinth.com/mod/XM0ifg8q",
-        "version": "1.4.0"
+        "version": "1.4.1"
     },
     {
-        "filename": "reeses-sodium-options-neoforge-2.2.4+mc1.21.1.jar",
+        "filename": "reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
         "name": "Reese's Sodium Options",
         "url": "https://modrinth.com/mod/Bh37bMuy",
-        "version": "2.2.4+mc1.21.1"
+        "version": "2.2.6+mc1.21.1"
     },
     {
         "filename": "resourcefullib-neoforge-1.21-3.0.12.jar",
@@ -960,10 +966,10 @@
         "version": "0.9.5+mc1.21.1"
     },
     {
-        "filename": "sophisticatedbackpacks-1.21.1-3.26.21.2249.jar",
+        "filename": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
         "name": "Sophisticated Backpacks",
         "url": "https://modrinth.com/mod/TyCTlI4b",
-        "version": "3.26.21"
+        "version": "3.26.23"
     },
     {
         "filename": "sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar",
@@ -972,16 +978,16 @@
         "version": "0.2.3"
     },
     {
-        "filename": "sophisticatedcore-1.21.1-1.5.33.2470.jar",
+        "filename": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
         "name": "Sophisticated Core",
         "url": "https://modrinth.com/mod/nmoqTijg",
-        "version": "1.5.33"
+        "version": "1.5.44"
     },
     {
-        "filename": "sophisticatedstorage-1.21.1-1.6.17.2224.jar",
+        "filename": "sophisticatedstorage-1.21.1-1.6.24.2256.jar",
         "name": "Sophisticated Storage",
         "url": "https://modrinth.com/mod/hMlaZH8f",
-        "version": "1.6.17"
+        "version": "1.6.24"
     },
     {
         "filename": "still-life-0.1.1.jar.disabled",
@@ -1002,10 +1008,10 @@
         "version": "1.3.1"
     },
     {
-        "filename": "trmt-0.5.1-1.21.1-neoforge.jar",
+        "filename": "trmt-0.6-1.21.1-neoforge.jar",
         "name": "The Roads More Travelled",
         "url": "https://modrinth.com/mod/74oZhrEe",
-        "version": "0.5.1-1.21.1-neoforge"
+        "version": "0.6-1.21.1-neoforge"
     },
     {
         "filename": "toms_storage-1.21-2.4.2.jar",
@@ -1026,10 +1032,10 @@
         "version": "0.4.3+mc1.21.1"
     },
     {
-        "filename": "waystones-neoforge-1.21.1-21.1.46.jar",
+        "filename": "waystones-neoforge-1.21.1-21.1.47.jar",
         "name": "Waystones",
         "url": "https://modrinth.com/mod/LOpKHB2A",
-        "version": "21.1.46"
+        "version": "21.1.47"
     },
     {
         "filename": "worldedit-mod-7.3.8.jar",
